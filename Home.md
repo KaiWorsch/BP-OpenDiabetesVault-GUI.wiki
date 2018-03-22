@@ -1,6 +1,4 @@
-# **OpenDiabetesVault - GUI**
-
----
+##  **OpenDiabetesVault - GUI**
 
 Welcome to our ODV-Wiki.  
 Use the links below to explore the side contents.  
