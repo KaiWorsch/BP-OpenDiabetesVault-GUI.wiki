@@ -1,5 +1,5 @@
 # Table of Contents
 
-Getting Started Developer
-Getting Started User
-Technical Documentation
+* [[Getting Started User]]  
+* [[Getting Started Developer]]  
+* [[Technical Documentation]] 
