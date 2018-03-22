@@ -3,4 +3,5 @@
 * [[Home]]  
 * [[Getting Started User]]  
 * [[Getting Started Developer]]  
-* [[Technical Documentation]] 
+* [[Technical Documentation]]  
+[[1. Architecture]]
