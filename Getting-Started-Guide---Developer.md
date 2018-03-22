@@ -1,6 +1,4 @@
-#  Getting Started Guide - Developer
-
----
+##  Getting Started Guide - Developer
 
 todo
 test
