@@ -1,7 +1,8 @@
 ### Preparation
 
 * **Netbeans**  
-We develop this GUI mainly with JavaFX. Since JavaFX is very compatible with Netbeans,  it is recommended to use the latest version of the Netbeans IDE. [Download](https://netbeans.org/downloads/)
+We develop this GUI mainly with JavaFX. Since JavaFX is very compatible with Netbeans,  
+it is recommended to use the latest version of the Netbeans IDE. [Download](https://netbeans.org/downloads/)
 
 * **JavaFX**  
 JavaFX is included with the standard JDK and JRE bundles. Please download the JDK or JRE to use JavaFX.
