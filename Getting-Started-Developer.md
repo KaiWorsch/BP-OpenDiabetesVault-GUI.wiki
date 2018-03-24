@@ -13,4 +13,6 @@ Java SE Development Kit 8. [Download](http://www.oracle.com/technetwork/java/jav
 We use the latest version of Gluon Scene Builder to design the GUI. But renounce the GUI elements of Gluon itself.
 [Download](http://gluonhq.com/products/scene-builder/#download)
 
+After you have installed the necessary software, you can start now.
+
 ### Get the Source
