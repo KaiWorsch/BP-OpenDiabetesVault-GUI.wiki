@@ -11,7 +11,7 @@
     * [[1.4 Slice]]  
     * [[1.5 Process]]  
     * [[1.6 Export]]  
-    * [[1.7 Menubar]]  
+    * [[1.7 Menu bar]]  
       * [[1.7.1 Help pages]]    
       * [[1.7.2 About page]]  
       * [[1.7.3 Options]]  
