@@ -10,6 +10,7 @@ To use JavaFX 8 features in NetBeans IDE 8.2, we recommend the
 Java SE Development Kit 8. [Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 * **Scene Builder**  
-
+We use the latest version of Gluon Scene Builder to design the GUI. But renounce the GUI elements of Gluon itself.
+[Download](http://gluonhq.com/products/scene-builder/#download)
 
 ### Get the Source
