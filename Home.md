@@ -1,5 +1,7 @@
 ##  **OpenDiabetesVault - GUI**
 
+![Logo](https://github.com/KaiWorsch/BP-OpenDiabetesVault-GUI/blob/master/src/opendiabetesvaultgui/wiki/images/Logo_small.png)
+
 Welcome to our ODV-Wiki.  
 Use the links below to explore the side contents.  
 You'll find a Getting Started Guide for users and developers.  
