@@ -12,8 +12,7 @@ For technical details, please have a look at the technical documentation.
 [[Getting Started Developer]]  
 [[Technical Documentation]]  
 
-:exclamation: The current status of the code is not up to date.
-OpenProject contains the latest code :exclamation:
+
 
 
 
