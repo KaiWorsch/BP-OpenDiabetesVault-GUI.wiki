@@ -18,7 +18,7 @@
       * [[1.7.4 View]]  
     * [[1.8 Navigationbar]]  
     * [[1.9 Design]]  
-    * [[2. Internationalization]]
+    * [[2.0 Internationalization]]
     * [[2.1 JavaDoc]]  
   * [[2. Requirements]]    
   * [[3. License Information]]  
