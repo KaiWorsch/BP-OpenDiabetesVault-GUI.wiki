@@ -15,4 +15,4 @@ After you have installed the necessary software, you can start now.
 
 ### Get the Source
 
-// todo...
+You can simply clone the source code from GitHub or download it from [here](https://github.com/KaiWorsch/BP-OpenDiabetesVault-GUI/archive/master.zip).
