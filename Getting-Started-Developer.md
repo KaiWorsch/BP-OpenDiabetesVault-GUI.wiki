@@ -11,8 +11,10 @@ JavaFX is included with the standard JDK and JRE bundles. To use JavaFX 8 featur
 We use the latest version of Gluon Scene Builder to design the GUI. But renounce the GUI elements of Gluon itself.
 [Download](http://gluonhq.com/products/scene-builder/#download)
 
-After you have installed the necessary software, you can start now.
+After you have installed the necessary software, you are ready to start.
 
 ### Get the Source
 
 You can simply clone the source code from GitHub or download it from [here](https://github.com/KaiWorsch/BP-OpenDiabetesVault-GUI/archive/master.zip).
+
+To get a rough overview, it is advisable to read the technical documentation.
