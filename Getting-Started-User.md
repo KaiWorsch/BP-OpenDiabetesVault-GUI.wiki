@@ -1,16 +1,28 @@
 ## Step 1  
-* Executing executable jar file  
+* Executing the executable  
+
+  * Run `java -jar BP-OpenDiabetesVault-GUI.jar` or start the application by doubleclick on the .jar file.
+
 ## Step 2  
 * First Start Routine  
+  * Set your password and choose a language.
+
+  ![auth0](https://github.com/KaiWorsch/BP-OpenDiabetesVault-GUI/blob/master/src/opendiabetesvaultgui/wiki/images/auth0.png)  
+
+  * Set the location of the database file.  
+
+  ![auth1](https://github.com/KaiWorsch/BP-OpenDiabetesVault-GUI/blob/master/src/opendiabetesvaultgui/wiki/images/auth1.png) 
 ## Step 3  
 * Authentication  
 
-![auth2](https://github.com/KaiWorsch/BP-OpenDiabetesVault-GUI/blob/master/src/opendiabetesvaultgui/wiki/images/auth2.png)  
+  *  Login with your password.
+
+  ![auth2](https://github.com/KaiWorsch/BP-OpenDiabetesVault-GUI/blob/master/src/opendiabetesvaultgui/wiki/images/auth2.png)  
 
 ## Step 4  
 * Patient Selection  
  
-![gui1](https://github.com/KaiWorsch/BP-OpenDiabetesVault-GUI/blob/master/src/opendiabetesvaultgui/wiki/images/gui1.png)  
+  ![gui1](https://github.com/KaiWorsch/BP-OpenDiabetesVault-GUI/blob/master/src/opendiabetesvaultgui/wiki/images/gui1.png)  
 
 ## Step 5  
 * Import 
