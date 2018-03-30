@@ -17,6 +17,7 @@
       * [[1.7.3 Options]]  
       * [[1.7.4 View]]  
     * [[1.8 Navigationbar]]  
+      * [[1.8.1 Adding new pages]]  
     * [[1.9 Design]]  
     * [[2.0 Internationalization]]
     * [[2.1 JavaDoc]]  
