@@ -4,6 +4,8 @@ With the ODV software we reach to improve the therapy to treat diabetes. We enco
 ODVs main goal is to gather patient data from different sources, such us fitness trackers or heart rate monitors.  
 ODV will convert these data into a common format, in order to filter the data and process it, using data mining and machine learning algorithms to automatically interpret the data.  
   
+In the following you can get a brief overview about the functionality ODV and how it looks:  
+  
 ## Step 1  
 * Executing the executable  
 
