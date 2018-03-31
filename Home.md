@@ -3,10 +3,10 @@
 
 ##  **OpenDiabetesVault - GUI**
 
-Welcome to our ODV-Wiki.  
-Use the links below to explore the side contents.  
-You'll find a Getting Started Guide for users and developers.  
-For technical details, please have a look at the technical documentation.  
+Welcome to the OpenDiabetesVault-Wiki.  
+Use the links below to explore this sites contents.  
+You'll find a getting started guide for users and developers.  
+For technical details, please take a look at our technical documentation.  
 
 [[Getting Started User]]  
 [[Getting Started Developer]]  
