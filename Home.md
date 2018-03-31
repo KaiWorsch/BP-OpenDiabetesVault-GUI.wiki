@@ -1,5 +1,4 @@
-![Logo]( BP-OpenDiabetesVault-GUI/resources/help/images/Logo_small.png )
-![Logo](resources/help/images/Logo_small.png)
+![Logo]( https://github.com/KaiWorsch/BP-OpenDiabetesVault-GUI/blob/master/resources/help/images/Logo_small.png )
 
 ##  **OpenDiabetesVault - GUI**
 
