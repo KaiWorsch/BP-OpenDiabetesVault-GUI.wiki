@@ -1,16 +1,16 @@
 OpenDiabetesVault (ODV) is mainly focused to be a software aimed for medical purposes. 
-The goal of ODV is, to improve the therapy, patients with diabetes can recieve. We encourage to use ODV at your doctors office.  
+The goal of ODV is, to improve the therapy, patients with diabetes can receive. We encourage to use ODV at your doctors' office.  
 We encourage doctors and medical assistants to use ODV.
   
 ODVs main goal is to gather patient data from various sources, such as fitness trackers or heart rate monitors.  
 ODV will then convert this data into one common format, in order to later filter the data and process it, using data mining and machine learning algorithms to automatically interpret the data.  
   
-You are able to get a brief overview about ODV and how it works below. 
+You are able to get a brief overview of ODV and how it works below. 
   
 ## Step 1  
 * Executing the executable  
 
-  * Run `java -jar BP-OpenDiabetesVault-GUI.jar`, or start the application by doubleclicking on the .jar file.
+  * Run `java -jar BP-OpenDiabetesVault-GUI.jar`, or start the application by double-clicking on the .jar file.
 
 ## Step 2  
 * First Start Routine  
