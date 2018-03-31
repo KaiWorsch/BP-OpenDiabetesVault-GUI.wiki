@@ -1,10 +1,11 @@
-The software OpenDiabetesVault(ODV) can be assigned to the field of medicine. 
-With the ODV software we reach to improve the therapy to treat diabetes. We encourage to use ODV at your doctors office.  
+OpenDiabetesVault (ODV) is mainly focused to be a software aimed for medical purposes. 
+The goal of ODV is, to improve the therapy, patients with diabetes can recieve. We encourage to use ODV at your doctors office.  
+We encourage doctors and medical assistants to use ODV.
   
-ODVs main goal is to gather patient data from different sources, such us fitness trackers or heart rate monitors.  
-ODV will convert these data into a common format, in order to filter the data and process it, using data mining and machine learning algorithms to automatically interpret the data.  
+ODVs main goal is to gather patient data from various sources, such as fitness trackers or heart rate monitors.  
+ODV will then convert this data into one common format, in order to later filter the data and process it, using data mining and machine learning algorithms to automatically interpret the data.  
   
-In the following you can get a brief overview about the functionality ODV and how it looks:  
+You are able to get a brief overview about ODV and how it works below. 
   
 ## Step 1  
 * Executing the executable  
