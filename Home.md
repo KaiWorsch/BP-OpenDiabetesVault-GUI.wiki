@@ -4,7 +4,7 @@
 ##  **OpenDiabetesVault - GUI**
 
 Welcome to the OpenDiabetesVault-Wiki.  
-Use the links below to explore this sites contents.  
+Use the links below to explore the contents of this site.  
 You'll find a getting started guide for users and developers.  
 For technical details, please take a look at our technical documentation.  
 
