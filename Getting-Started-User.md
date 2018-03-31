@@ -1,7 +1,7 @@
 ## Step 1  
 * Executing the executable  
 
-  * Run `java -jar BP-OpenDiabetesVault-GUI.jar` or start the application by doubleclick on the .jar file.
+  * Run `java -jar BP-OpenDiabetesVault-GUI.jar`, or start the application by doubleclicking on the .jar file.
 
 ## Step 2  
 * First Start Routine  
