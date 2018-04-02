@@ -16,22 +16,22 @@ You are able to get a brief overview of ODV and how it works below.
 * First Start Routine  
   * Set your password and choose a language.
 
-  ![auth0](https://github.com/KaiWorsch/BP-OpenDiabetesVault-GUI/blob/master/resources/help/images/auth0.png)  
+  ![auth0](https://github.com/KaiWorsch/BP-OpenDiabetesVault-GUI/blob/master/wiki/images/auth0.png)  
 
   * Set the location of the database file.  
 
-  ![auth1](https://github.com/KaiWorsch/BP-OpenDiabetesVault-GUI/blob/master/resources/help/images/auth1.png) 
+  ![auth1](https://github.com/KaiWorsch/BP-OpenDiabetesVault-GUI/blob/master/wiki/images/auth1.png) 
 ## Step 3  
 * Authentication  
 
   *  Login with your password.
 
-  ![auth2](https://github.com/KaiWorsch/BP-OpenDiabetesVault-GUI/blob/master/resources/help/images/auth2.png)  
+  ![auth2](https://github.com/KaiWorsch/BP-OpenDiabetesVault-GUI/blob/master/wiki/images/auth2.png)  
 
 ## Step 4  
 * Patient Selection  
  
-  ![gui1](https://github.com/KaiWorsch/BP-OpenDiabetesVault-GUI/blob/master/resources/help/images/gui1.png)  
+  ![gui1](https://github.com/KaiWorsch/BP-OpenDiabetesVault-GUI/blob/master/wiki/images/gui1.png)  
 
 ## Step 5  
 * Import 
