@@ -10,7 +10,8 @@ You are able to get a brief overview of ODV and how it works below.
 ## Step 1  
 * Executing the executable  
 
-  * Run `java -jar OpenDiabetesVault.jar`, or start the application by double-clicking on the .jar file.
+  * Run `java -jar OpenDiabetesVault.jar`, or start the application by double-clicking on the .jar file.  
+You can download the Jar .
 
 ## Step 2  
 * First Start Routine  
